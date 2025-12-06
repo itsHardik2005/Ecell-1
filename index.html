@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="line.css">
+    <link rel="stylesheet" href="mainBg.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Martel+Sans:wght@900&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            font-family: "Josefin Sans", sans-serif;
+            margin: 0;
+        }
+.main {
+    height: 100vh;
+    width: 100%;
+    color: white;
+    background-image: url(bg.png);
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+li {
+    list-style: none;
+}
+
+.mainHeader {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.mainHeader img {
+    color: white;
+    width: 150px;
+    height: 150px;
+}
+
+.Nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    gap: 65px;
+}
+
+.Nav li {
+    font-size: 30px;
+    color: rgb(223, 190, 140);
+}
+
+.Nav li:hover {
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+.hover-underline-animation {
+    display: inline-block;
+    position: relative;
+}
+
+.hover-underline-animation::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 4px;
+    margin-top: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #ffffff;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+
+.hover-underline-animation:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+.firstLine ul {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: auto;
+    padding: 20;
+    top: 450px;
+    left: 450px;
+}
+
+.think {
+    font-size: 55px;
+    color: white;
+}
+
+.Entrepreneurship {
+    font-size: 80px;
+    line-height: 112px;
+    font-weight: 700;
+}
+
+.explore {
+    margin-top: 20px;
+    font-size: 25px;
+    padding: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    background: none;
+    color: white;
+    border: 4px solid white;
+    /* border-radius: 4px; */
+}
+
+.explore:hover {
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 25px;
+    padding: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    background: none;
+    color: white;
+    border: 4px solid white;
+    /* border-radius: 4px; */
+}
+
+.about {
+    margin-top: 200px;
+    height: 1100px;
+    width: 100%;
+}
+
+.about img {
+    position: relative;
+    /* margin-top: 200px; */
+    border-radius: 40px;
+
+    height: 664px;
+    width: 885px;
+}
+
+.aboutImage {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+
+.aboutContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.aboutContentDiv {
+    height: 330px;
+    width: 885px;
+    margin-top: 40px;
+    font-size: larger;
+}
+
+.aboutHeading {
+    font-size: 90px;
+}
+
+/* Whole section background */
+.startup {
+    background: #000;
+    padding: 40px;
+    min-height: 100vh;
+    color: white;
+}
+
+/* Main container */
+.this {
+    list-style: none;
+    display: flex;
+    gap: 400px;
+    align-items: center;
+}
+
+/* Logo image */
+.this img {
+    width: 600px;
+    height: auto;
+    border-radius: 10px;
+    /* border: 1px solid #222; */
+}
+
+/* "Our Startup" title */
+.Our {
+    font-size: 70px;
+    font-weight: 700;
+    margin-bottom: 25px;
+
+    /* gap: 200px; */
+}
+.templates{
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+}
+/* Startup list container */
+#startupOla {
+    /* width: 400px; */
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+/* Card design for each startup item */
+.templatesOfStartup {
+    background: #111;
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 40px;
+    width: 400px;
+    font-weight: 600;
+    border: 1px solid #222;
+    transition: 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Hover animation */
+.templatesOfStartup:hover {
+    background: #1a1a1a;
+    border-color: #444;
+    transform: translateY(-4px);
+    box-shadow: 0px 4px 18px rgba(255,255,255,0.1);
+}
+
+/* Description inside each card */
+.templatesOfStartup div {
+    margin-top: 10px;
+    background: #0d0d0d;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #cccccc;
+    border: 1px solid #222;
+}
+
+        
+    </style>
+</head>
+
+<body style="background-color: white;">
+    <div class="main">
+        <header>
+            <ul class="mainHeader">
+                <li><img src="logoWhite.png" alt=""></li>
+                <li>
+                    <ul class="Nav">
+                        <li class="hover-underline-animation">Home</li>
+                        <li class="hover-underline-animation">Founder</li>
+                        <li class="hover-underline-animation">Member</li>
+                        <li class="hover-underline-animation">Idea</li>
+                        <li class="hover-underline-animation">Event</li>
+                        <li class="hover-underline-animation">About</li>
+                        <li class="hover-underline-animation">Contact</li>
+
+                    </ul>
+                </li>
+            </ul>
+        </header>
+        <section class="firstLine">
+            <ul>
+                <li class="think">
+                    Think. Create. Lead.
+                </li>
+                <li class="Entrepreneurship">
+                    Entrepreneurship Cell
+                </li>
+                <li class="Entrepreneurship">
+                    HALDIA INSTITTUTE OF TECHNOLOGY
+                </li>
+                <li>
+                    <button class="explore">
+                        Explore
+                    </button>
+                </li>
+            </ul>
+
+        </section>
+    </div>
+    <section class="about">
+        <ul class="aboutImage">
+            <li>
+                <img src="https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg" alt="">
+            </li>
+            <li>
+                <ul class="aboutContent">
+                    <li class="aboutHeading">
+                        <div>About Us</div>
+                    </li>
+                    <li>
+                        <div class="aboutContentDiv">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut, optio
+                            illo ab explicabo assumenda cum maxime, accusamus totam consectetur, deserunt pariatur
+                            adipisci delectus quisquam debitis veritatis earum autem minima quidem. Ipsum, deleniti eum.
+                            Aut, necessitatibus ipsa quam esse est laboriosam accusamus rem dolorem? Porro at quasi modi
+                            vitae molestias. Qui fugit voluptate ex deserunt similique explicabo odio nulla, illum eos
+                            cupiditate impedit perspiciatis, vitae doloremque distinctio officia voluptatibus officiis
+                            illo aut, consectetur veniam minima quas laborum. Facilis sit omnis praesentium harum
+                            adipisci nostrum iusto repellat itaque! Excepturi est mollitia porro odio tempora magni
+                            deleniti, quasi sapiente magnam exercitationem, ut delectus ex laudantium, officiis modi.
+                            Dicta voluptates autem ad ipsam provident unde, voluptatum ipsum maxime optio laboriosam
+                            repudiandae quisquam enim doloribus possimus? Aperiam quae distinctio voluptatum error illo
+                            optio eum iste autem? Facilis recusandae ratione fugiat quas ullam. Maiores nostrum
+                            explicabo beatae totam repellat! Numquam amet cumque dicta asperiores praesentium, accusamus
+                            aliquid, soluta culpa optio illo, autem facere ab assumenda suscipit provident. Quae animi,
+                            obcaecati maiores dolorum quibusdam quia fugit, similique dolores sit repellat doloremque
+                            ullam. Aut optio cum incidunt sint dolor soluta quas tenetur eos id nemo quae, quo animi?
+                            Beatae consequatur quisquam deleniti, minima quo harum saepe eveniet facere!</div>
+                        <div class="aboutContentDiv">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut, optio
+                            illo ab explicabo assumenda cum maxime, accusamus totam consectetur, deserunt pariatur
+                            adipisci delectus quisquam debitis veritatis earum autem minima quidem. Ipsum, deleniti eum.
+                            Aut, necessitatibus ipsa quam esse est laboriosam accusamus rem dolorem? Porro at quasi modi
+                            vitae molestias. Qui fugit voluptate ex deserunt similique explicabo odio nulla, illum eos
+                            cupiditate impedit perspiciatis, vitae doloremque distinctio officia voluptatibus officiis
+                            illo aut, consectetur veniam minima quas laborum. Facilis sit omnis praesentium harum
+                            adipisci nostrum iusto repellat itaque! Excepturi est mollitia porro odio tempora magni
+                            deleniti, quasi sapiente magnam exercitationem, ut delectus ex laudantium, officiis modi.
+                            Dicta voluptates autem ad ipsam provident unde, voluptatum ipsum maxime optio laboriosam
+                            repudiandae quisquam enim doloribus possimus? Aperiam quae distinctio voluptatum error illo
+                            optio eum iste autem? Facilis recusandae ratione fugiat quas ullam. Maiores nostrum
+                            explicabo beatae totam repellat! Numquam amet cumque dicta asperiores praesentium, accusamus
+                            aliquid, soluta culpa optio illo, autem facere ab assumenda suscipit provident. Quae animi,
+                            obcaecati maiores dolorum quibusdam quia fugit, similique dolores sit repellat doloremque
+                            ullam. Aut optio cum incidunt sint dolor soluta quas tenetur eos id nemo quae, quo animi?
+                            Beatae consequatur quisquam deleniti, minima quo harum saepe eveniet facere!</div>
+
+
+                    </li>
+                </ul>
+            </li>
+        </ul>
+
+
+    </section>
+    <section class="startup">
+        <ul class="this">
+            <li>
+                <img src="startupLogo.png" alt="">
+            </li>
+            <li style="color: white ;">
+                <ul class="templates">
+                    <li class="Our">Our Startup</li>
+                    <ul id="startupOla">
+                        <li class="templatesOfStartup ">GymPass
+                            <div style="font-size: 20px;">
+                                GymPass is a fitness-tech startup revolutionizing how India accesses gyms. It offers
+                                flexible, pay-per-use access to a wide network of partner gyms, eliminating the need for
+                                long-term memberships. Users—including students, travelers, and fitness enthusiasts—can
+                                discover nearby gyms and check in using a QR-based system, with real-time, hourly
+                                billing. At the same time, GymPass helps local gyms boost visibility and footfall
+                                through a centralized platform, creating a win-win for users and fitness centers alike.
+                            </div>
+                        </li>
+                        <li class="templatesOfStartup">BullBear AI
+                            <div style="font-size: 20px;">
+                                BullBear AI is a cutting-edge fintech platform that is revolutionizing the process of
+                                making investment decisions. Using advanced machine learning, real-time sentiment
+                                analysis, and automated trading bots, it empowers both individual investors and
+                                institutions to trade smarter, reduce risk, and protect wealth. Designed for clarity in
+                                chaotic markets, BullBear AI replaces emotion and guesswork with intelligent,
+                                data-driven action. Built by a passionate team of innovators, it’s not just another
+                                trading tool—it’s your personal investment brain, setting a new benchmark in the future
+                                of investing.
+                            </div>
+                        </li>
+                    </ul>
+
+                </ul>
+            </li>
+        </ul>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+
+  <!-- Google Fonts (kept identical to your original) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Martel+Sans:wght@900&family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CDN (single-file use) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Keep font family exactly as your original for any text where Tailwind utilities can't set it */
+    :root { --josefin: "Josefin Sans", sans-serif; }
+    /* Small utility to allow your existing class-based selectors to override when needed */
+    .this img { object-fit: cover; }
+  </style>
+</head>
+
+<body class="bg-white" style="font-family: 'Josefin Sans', sans-serif;">
+
+  <div class="main h-screen w-full text-white bg-center bg-no-repeat bg-cover"
+       style="background-image: url('bg.png');">
+    <header>
+      <ul class="mainHeader flex justify-around items-center">
+        <li><img src="logoWhite.png" alt="" class="w-36 h-36 object-contain"></li>
+        <li>
+          <ul class="Nav flex justify-around items-center flex-row gap-16">
+            <li class="hover-underline-animation text-3xl text-[rgb(223,190,140)] hover:text-white">Home</li>
+            <li class="hover-underline-animation text-3xl text-[rgb(223,190,140)] hover:text-white">Founder</li>
+            <li class="hover-underline-animation text-3xl text-[rgb(223,190,140)] hover:text-white">Member</li>
+            <li class="hover-underline-animation text-3xl text-[rgb(223,190,140)] hover:text-white">Idea</li>
+            <li class="hover-underline-animation text-3xl text-[rgb(223,190,140)] hover:text-white">Event</li>
+            <li class="hover-underline-animation text-3xl text-[rgb(223,190,140)] hover:text-white">About</li>
+            <li class="hover-underline-animation text-3xl text-[rgb(223,190,140)] hover:text-white">Contact</li>
+          </ul>
+        </li>
+      </ul>
+    </header>
+
+    <section class="firstLine relative">
+      <ul class="absolute top-[450px] left-[450px] flex flex-col items-center justify-center p-5">
+        <li class="think text-[55px] text-white">Think. Create. Lead.</li>
+        <li class="Entrepreneurship text-[80px] leading-[112px] font-extrabold text-white">Entrepreneurship Cell</li>
+        <li class="Entrepreneurship text-[80px] leading-[112px] font-extrabold text-white">HALDIA INSTITTUTE OF TECHNOLOGY</li>
+        <li>
+          <button class="explore mt-5 text-[25px] px-10 py-5 border-4 border-white text-white bg-transparent hover:cursor-pointer">
+            Explore
+          </button>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="about mt-52">
+    <ul class="aboutImage flex justify-around items-start list-none">
+      <li>
+        <img src="https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg" alt=""
+             class="rounded-[40px] h-[664px] w-[885px] object-cover">
+      </li>
+      <li>
+        <ul class="aboutContent flex flex-col justify-between">
+          <li class="aboutHeading text-[90px] font-normal"><div>About Us</div></li>
+          <li>
+            <div class="aboutContentDiv h-[330px] w-[885px] mt-10 text-lg">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut, optio illo ab explicabo assumenda cum maxime, accusamus totam consectetur, deserunt pariatur adipisci delectus quisquam debitis veritatis earum autem minima quidem. Ipsum, deleniti eum. Aut, necessitatibus ipsa quam esse est laboriosam accusamus rem dolorem? Porro at quasi modi vitae molestias. Qui fugit voluptate ex deserunt similique explicabo odio nulla, illum eos cupiditate impedit perspiciatis, vitae doloremque distinctio officia voluptatibus officiis illo aut, consectetur veniam minima quas laborum. Facilis sit omnis praesentium harum adipisci nostrum iusto repellat itaque! Excepturi est mollitia porro odio tempora magni deleniti, quasi sapiente magnam exercitationem, ut delectus ex laudantium, officiis modi. Dicta voluptates autem ad ipsam provident unde, voluptatum ipsum maxime optio laboriosam repudiandae quisquam enim doloribus possimus? Aperiam quae distinctio voluptatum error illo optio eum iste autem? Facilis recusandae ratione fugiat quas ullam. Maiores nostrum explicabo beatae totam repellat! Numquam amet cumque dicta asperiores praesentium, accusamus aliquid, soluta culpa optio illo, autem facere ab assumenda suscipit provident. Quae animi, obcaecati maiores dolorum quibusdam quia fugit, similique dolores sit repellat doloremque ullam. Aut optio cum incidunt sint dolor soluta quas tenetur eos id nemo quae, quo animi? Beatae consequatur quisquam deleniti, minima quo harum saepe eveniet facere!
+            </div>
+
+            <div class="aboutContentDiv h-[330px] w-[885px] mt-6 text-lg">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut, optio illo ab explicabo assumenda cum maxime, accusamus totam consectetur, deserunt pariatur adipisci delectus quisquam debitis veritatis earum autem minima quidem. Ipsum, deleniti eum. Aut, necessitatibus ipsa quam esse est laboriosam accusamus rem dolorem? Porro at quasi modi vitae molestias. Qui fugit voluptate ex deserunt similique explicabo odio nulla, illum eos cupiditate impedit perspiciatis, vitae doloremque distinctio officia voluptatibus officiis illo aut, consectetur veniam minima quas laborum. Facilis sit omnis praesentium harum adipisci nostrum iusto repellat itaque! Excepturi est mollitia porro odio tempora magni deleniti, quasi sapiente magnam exercitationem, ut delectus ex laudantium, officiis modi. Dicta voluptates autem ad ipsam provident unde, voluptatum ipsum maxime optio laboriosam repudiandae quisquam enim doloribus possimus? Aperiam quae distinctio voluptatum error illo optio eum iste autem? Facilis recusandae ratione fugiat quas ullam. Maiores nostrum explicabo beatae totam repellat! Numquam amet cumque dicta asperiores praesentium, accusamus aliquid, soluta culpa optio illo, autem facere ab assumenda suscipit provident. Quae animi, obcaecati maiores dolorum quibusdam quia fugit, similique dolores sit repellat doloremque ullam. Aut optio cum incidunt sint dolor soluta quas tenetur eos id nemo quae, quo animi? Beatae consequatur quisquam deleniti, minima quo harum saepe eveniet facere!
+            </div>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section class="startup bg-black py-10 min-h-1/3 text-white">
+    <ul class="this list-none flex gap-40 items-center">
+      <li>
+        <img src="startupLogo.png" alt="" class="w-[600px] h-auto rounded-lg object-cover">
+      </li>
+      <li style="color: white;">
+        <ul class="templates gap-12 flex flex-col justify-center items-center w-[600px]">
+          <li class="Our text-[70px] font-bold mb-6">Our Startup</li>
+
+          <ul id="startupOla" class="list-none flex flex-row gap-6">
+            <li class="templatesOfStartup bg-[#111] p-5 rounded-xl text-[40px] w-[400px] font-semibold border border-[#222] transition-transform duration-300 cursor-pointer flex flex-col gap-7 hover:bg-[#1a1a1a] hover:-translate-y-1 hover:shadow-[0_4px_18px_rgba(255,255,255,0.06)]">
+              GymPass
+              <div style="font-size:20px;" class="bg-[#0d0d0d] p-4 rounded-md text-[15px] leading-6 text-[#cccccc] border border-[#222]">
+                GymPass is a fitness-tech startup revolutionizing how India accesses gyms. It offers
+                flexible, pay-per-use access to a wide network of partner gyms, eliminating the need for
+                long-term memberships. Users—including students, travelers, and fitness enthusiasts—can
+                discover nearby gyms and check in using a QR-based system, with real-time, hourly
+                billing. At the same time, GymPass helps local gyms boost visibility and footfall
+                through a centralized platform, creating a win-win for users and fitness centers alike.
+              </div>
+            </li>
+
+            <li class="templatesOfStartup bg-[#111] p-5 rounded-xl text-[40px] w-[400px] font-semibold border border-[#222] transition-transform duration-300 cursor-pointer flex flex-col gap-7 hover:bg-[#1a1a1a] hover:-translate-y-1 hover:shadow-[0_4px_18px_rgba(255,255,255,0.06)]">
+              BullBear AI
+              <div style="font-size:20px;" class="bg-[#0d0d0d] p-4 rounded-md text-[15px] leading-6 text-[#cccccc] border border-[#222]">
+                BullBear AI is a cutting-edge fintech platform that is revolutionizing the process of
+                making investment decisions. Using advanced machine learning, real-time sentiment
+                analysis, and automated trading bots, it empowers both individual investors and
+                institutions to trade smarter, reduce risk, and protect wealth. Designed for clarity in
+                chaotic markets, BullBear AI replaces emotion and guesswork with intelligent,
+                data-driven action. Built by a passionate team of innovators, it’s not just another
+                trading tool—it’s your personal investment brain, setting a new benchmark in the future
+                of investing.
+              </div>
+            </li>
+          </ul>
+
+        </ul>
+      </li>
+    </ul>
+  </section>
+  <section class="startup bg-white py-10 min-h-1/3 text-white">
+    
+  </section>
+
+</body>
+</html>
